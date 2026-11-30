@@ -3,21 +3,30 @@ title: "Añadir y encontrar materiales"
 description: "Organiza archivos de referencia y comprueba cuándo están listos."
 ---
 import ProductScreenshot from '../../../../components/ProductScreenshot.astro';
-import shot0 from '../../../../assets/screenshots/es/materials-library.jpg';
-import shot1 from '../../../../assets/screenshots/es/new-collection.jpg';
+import shot0 from '../../../../assets/screenshots/materials-library.jpg';
+import shot1 from '../../../../assets/screenshots/new-collection.jpg';
 
-Los propietarios y administradores usan **Material**, en la barra lateral, para encontrar y organizar archivos. Si gestionas un espacio, usa su pestaña **Materiales**. Lo que puedes ver depende del espacio de trabajo y de tus permisos.
+Usa **Materiales** para encontrar y organizar archivos. Lo que puedes ver depende del espacio de trabajo y de tus permisos.
 
 ## Añadir un archivo
 
-1. Abre **Material** en la barra lateral o la pestaña **Materiales** de tu espacio.
+1. Abre **Materiales** en tu espacio de trabajo.
 2. Entra en la colección donde quieras guardarlo o permanece en el nivel principal.
-3. Selecciona **Subir** y elige tu archivo.
+3. Usa la acción de carga y elige tu archivo.
 4. Mantén la página abierta durante la carga. Comprueba el estado al terminar.
 
-<ProductScreenshot src={shot0} lang="es" alt="Colección de materiales con dos archivos de texto subidos y listos." caption="Una colección con archivos subidos. Listo significa que las actividades pueden usar el archivo." />
+<ProductScreenshot src={shot0} lang="es" alt="Controles para crear una colección, cargar archivos y buscar materiales." caption="Controles de carga y búsqueda en la demo alemana. Neue Sammlung significa Nueva colección; Hochladen significa Cargar." />
 
 El control de carga indica los archivos aceptados. Si se rechaza uno, revisa el mensaje sobre tipo o tamaño.
+
+## Decidir quién puede usar una fuente
+
+Cada fuente vinculada muestra dos interruptores en su tarjeta: **IA: sí / no** y **Estudiantes: sí / no**. Selecciona uno para cambiarlo; no hace falta abrir un menú de ajustes.
+
+- **IA** decide si el asistente puede usar la fuente como base para contenido generado y respuestas.
+- **Estudiantes** decide si los estudiantes ven el archivo en su actividad y en los chats.
+
+Ambos ajustes pertenecen al vínculo entre la fuente y su destino (área o actividad), no al archivo. El mismo archivo puede ser visible en una actividad y estar oculto en otra. Quién puede cambiarlos no varía: el profesorado que puede editar el destino.
 
 ## Comprobar que esté listo
 
@@ -27,7 +36,7 @@ La carga puede terminar mientras el contenido aún se prepara. Comprueba su disp
 
 Elige nombres descriptivos, como «Trabajo de campo en el río — fuentes». Selecciona **Nueva colección**, escribe un nombre y pulsa **Crear** para agrupar materiales relacionados.
 
-<ProductScreenshot src={shot1} lang="es" alt="Diálogo Nueva colección con un nombre de ejemplo." caption="Pon un nombre a la colección y selecciona Crear. Para esta captura se canceló el diálogo." />
+<ProductScreenshot src={shot1} lang="es" alt="Diálogo de nueva colección con el nombre de ejemplo Einführung in SAP y botones para cancelar y crear." caption="El nombre de ejemplo significa Introducción a SAP. Erstellen significa Crear. Un nombre breve y claro facilita encontrar la colección." />
 
 Antes de usar un archivo, ábrelo y comprueba que sea la versión correcta. Añadir materiales no asigna por sí solo una actividad a un grupo.
 
