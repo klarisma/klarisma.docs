@@ -24,7 +24,7 @@ export default defineConfig({
     logo: { src: './src/assets/logo.png', replacesTitle: false },
     favicon: '/favicon-32x32.png',
     customCss: ['./src/styles/custom.css'],
-    components: { Head: './src/components/Head.astro', LanguageSelect: './src/components/LanguageSelect.astro' },
+    components: { Head: './src/components/Head.astro', LanguageSelect: './src/components/LanguageSelect.astro', SocialIcons: './src/components/SocialIcons.astro' },
     social: [{ icon: 'external', label: 'Klarisma', href: 'https://app.klarisma.de' }],
     sidebar: [
       { label: 'Start here', translations: { de: 'Erste Schritte', es: 'Primeros pasos' }, items: [
