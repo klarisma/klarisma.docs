@@ -1,0 +1,13 @@
+---
+// Header links: the Klarisma website as text (visitors come from and go back to it), then the default icons (app).
+import DefaultSocialIcons from '@astrojs/starlight/components/SocialIcons.astro';
+const lang = Astro.currentLocale ?? 'en';
+const label = { de: 'Website', es: 'Sitio web' }[lang] ?? 'Website';
+const href = { de: 'https://klarisma.de/de', es: 'https://klarisma.de/es' }[lang] ?? 'https://klarisma.de/en';
+---
+<a class="site-link" href={href}>{label}</a>
+<DefaultSocialIcons />
+<style>
+  .site-link { color: var(--sl-color-text-accent); font-size: var(--sl-text-sm); font-weight: 600; text-decoration: none; white-space: nowrap; }
+  .site-link:hover { color: var(--sl-color-white); }
+</style>
