@@ -22,7 +22,7 @@ export default defineConfig({
     defaultLocale: 'root',
     locales: { root: { label: 'English', lang: 'en' }, de: { label: 'Deutsch', lang: 'de' }, es: { label: 'Español', lang: 'es' } },
     logo: { src: './src/assets/logo.svg', replacesTitle: false },
-    favicon: '/favicon-32x32.png',
+    favicon: '/favicon.svg',
     head: [
       { tag: 'link', attrs: { rel: 'icon', href: `${siteUrl.pathname}favicon.ico`, sizes: 'any' } },
       { tag: 'link', attrs: { rel: 'icon', type: 'image/png', sizes: '16x16', href: `${siteUrl.pathname}favicon-16x16.png` } },
