@@ -23,7 +23,7 @@ the checks on pull requests and pushes. After enabling Pages, set
 `dist/` artifact. Until then, CI only checks. In repository Settings → Pages,
 choose **GitHub Actions**. With owner approval, this docs-only repository is
 public; the app and internal Klarisma repositories remain private. The public site
-is https://lyrea-studios.github.io/sokra.docs/.
+is https://klarisma.github.io/klarisma.docs/.
 
 ## Custom domain docs.klarisma.de
 
@@ -31,11 +31,11 @@ The planned address is `https://docs.klarisma.de/`. The site already builds for
 it: `DOCS_SITE_URL=https://docs.klarisma.de/ npm run build` serves from `/`
 instead of `/sokra.docs/`. In CI, `actions/configure-pages` supplies the real
 Pages URL, so the workflow follows the domain without code changes. Until the
-domain is live, the site stays at https://lyrea-studios.github.io/sokra.docs/.
+domain is live, the site stays at https://klarisma.github.io/klarisma.docs/.
 
 To switch:
 
-1. Add a DNS `CNAME` record `docs` → `lyrea-studios.github.io`.
+1. Add a DNS `CNAME` record `docs` → `klarisma.github.io`.
 2. In repository Settings → Pages, enter `docs.klarisma.de` as the custom
    domain, wait for the DNS check, then turn on **Enforce HTTPS**. GitHub
    redirects the old Pages URL to the new domain.

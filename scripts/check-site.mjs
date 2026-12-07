@@ -5,7 +5,7 @@ import { parse } from 'parse5';
 
 const root = path.resolve(import.meta.dirname, '..');
 const output = path.join(root, 'dist');
-const base = new URL(process.env.DOCS_SITE_URL || 'https://lyrea-studios.github.io/sokra.docs/');
+const base = new URL(process.env.DOCS_SITE_URL || 'https://klarisma.github.io/klarisma.docs/');
 base.pathname = base.pathname.replace(/\/+$/, '') + '/';
 // Use / on every OS so route checks also work on Windows.
 const files = (await readdir(output, { recursive: true })).map(file => file.split(path.sep).join('/'));
