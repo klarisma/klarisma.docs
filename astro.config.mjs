@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 // The Pages workflow supplies its real URL. No custom domain is assumed.
-const siteUrl = new URL(process.env.DOCS_SITE_URL || 'https://lyrea-studios.github.io/sokra.docs/');
+const siteUrl = new URL(process.env.DOCS_SITE_URL || 'https://klarisma.github.io/klarisma.docs/');
 
 export default defineConfig({
   site: siteUrl.origin,

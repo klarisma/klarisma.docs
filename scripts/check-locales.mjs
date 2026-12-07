@@ -6,7 +6,7 @@ import { parse } from 'parse5';
 const root = path.resolve(import.meta.dirname, '..');
 const source = path.join(root, 'src/content/docs');
 const output = path.join(root, 'dist');
-const base = new URL(process.env.DOCS_SITE_URL || 'https://lyrea-studios.github.io/sokra.docs/');
+const base = new URL(process.env.DOCS_SITE_URL || 'https://klarisma.github.io/klarisma.docs/');
 base.pathname = base.pathname.replace(/\/+$/, '') + '/';
 const localePrefixes = { en: '', de: 'de/', es: 'es/' };
 const sourceFiles = (await readdir(source, { recursive: true })).map(file => file.split(path.sep).join('/')).filter(file => /\.mdx?$/.test(file));
